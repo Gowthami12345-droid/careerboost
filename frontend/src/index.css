@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0F1729;
+  --color-ink-light: #1A2540;
+  --color-paper: #F5F3EE;
+  --color-boost: #FFB454;
+  --color-boost-dim: #E89B3C;
+  --color-signal: #818CF8;
+  --color-mint: #6EE7B7;
+  --color-danger: #F87171;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  scrollbar-color: var(--color-boost-dim) transparent;
+}
+
+::selection {
+  background: var(--color-boost);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@keyframes ascend {
+  0% { stroke-dashoffset: 1000; }
+  100% { stroke-dashoffset: 0; }
+}
+
+.trajectory-path {
+  stroke-dasharray: 1000;
+  animation: ascend 2.4s ease-out forwards;
+}
